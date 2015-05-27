@@ -1,4 +1,4 @@
-# [Demo](#) [Download](https://github.com/mynimi/Frosted-Cupcake/archive/master.zip)
+# [[Demo](#)] [[Download](https://github.com/mynimi/Frosted-Cupcake/archive/master.zip)]
 
 ## Willkommen zum Wiki von Frosted Cupcake!
 
