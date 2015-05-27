@@ -1,3 +1,4 @@
+[English Version](#english)
 ## Installation
 
 Es gibt zwei Möglichkeiten, wie du das Template installieren kannst.
@@ -15,7 +16,7 @@ Ich persönlich bevorzuge die zweite Variante, aber ich werde beide hier abdecke
 6. Das Theme ist nun live.
 7. Nun musst du nur noch in **Layout** wechseln und dort die Gadgets verschieben, bis alles stimmt.
 
-### Version 2: Einfügen in den Blogger-Editor
+### <a name="english"></a>Version 2: Einfügen in den Blogger-Editor
 1. In der Sidebar klicke auf **Layout** und schreib dir alle Gadgets und ihre Einstellungen auf. Sie werden nicht mehr vorhanden sein, nachdem das Template hochgeladen wurde. (Das ist die ultimative Möglichkeit, um die Gadgets mal bisschen aufzuräumen!) 
 2. Klicke auf **Vorlage***
 3. Öffne `frosted-cupcake.xml` mit einem Editor, um den Code zu sehen und kopiere ihn.
@@ -27,7 +28,7 @@ Ich persönlich bevorzuge die zweite Variante, aber ich werde beide hier abdecke
 
 ---
 
-## Installation
+## Install
 
 There are two main possibilities on how to go about installing a blogger template.
 
