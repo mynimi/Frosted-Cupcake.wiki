@@ -1,4 +1,5 @@
-<h2 style="display: inline !important;">Installation</h2> <span>[[English Version](#english)]</span>
+[[English Version](#english)]
+## <a name="german"></a>Installation
 
 Es gibt zwei Möglichkeiten, wie du das Template installieren kannst.
 Bei der ersten Version lädst du das Template hoch und räumst danach auf.
@@ -26,7 +27,7 @@ Ich persönlich bevorzuge die zweite Variante, aber ich werde beide hier abdecke
 
 
 ---
-
+[[Deutsche Version](#german)]
 ## <a name="english"></a>Install
 
 There are two main possibilities on how to go about installing a blogger template.
