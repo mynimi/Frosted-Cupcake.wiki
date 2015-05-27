@@ -1,4 +1,4 @@
-<h2 style="display: inline">Installation</h2> <span>[[English Version](#english)]</span>
+<h2 style="display: inline !important;">Installation</h2> <span>[[English Version](#english)]</span>
 
 Es gibt zwei Möglichkeiten, wie du das Template installieren kannst.
 Bei der ersten Version lädst du das Template hoch und räumst danach auf.
