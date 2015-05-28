@@ -8,7 +8,9 @@ Das Header-Bild zu ändern, ist ein einigen wenigen Schritten gemacht.
 3. Suche nach `#header:before`
 4. Innerhalb der eckigen Klammern ersetze den Link zwischen den Klammern bei `background: url(HIERKOMMTDEINLINK);`
 5. Speichern
+
 ---
+
 <a name="english"></a>[[Deutsche Version](#german)]
 ## Change Header image
 
