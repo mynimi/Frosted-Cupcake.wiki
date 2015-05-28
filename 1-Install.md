@@ -15,6 +15,7 @@ Ich persönlich bevorzuge die zweite Variante, aber ich werde beide hier abdecke
 5. Klcike **Hochladen**
 6. Das Theme ist nun live.
 7. Nun musst du nur noch in **Layout** wechseln und dort die Gadgets verschieben, bis alles stimmt.
+_Hinweis:_ Zum Teil sind noch Blogger-eigene Gadgets drin wie die Attribution oder die Navbar, die zum Teil etwas mühsam sind. Falls du diese noch löschen kannst, einfach in den Code gehen und dort rauslöschen.
 
 ### Version 2: Einfügen in den Blogger-Editor
 1. In der Sidebar klicke auf **Layout** und schreib dir alle Gadgets und ihre Einstellungen auf. Sie werden nicht mehr vorhanden sein, nachdem das Template hochgeladen wurde. (Das ist die ultimative Möglichkeit, um die Gadgets mal bisschen aufzuräumen!) 
@@ -48,6 +49,7 @@ For both of these the first thing you want to do is of course log into the [blog
 5. Click **Upload**
 6. The Theme is now uploaded.
 7. Now All you have to do is go into **Layout** and move the widgets around as you want to.
+_Note:_ Sometimes some widgets from blogger are still stuck in there (like attribution and the navbar) and they are not deleteable from the layout tab. If that's the case just go into the code and delete them from there.
 
 ### Version 2: Pasting into the Blogger Editor
 1. In the sidebar click on **Layout** and write down all of the widgets you are using including all of the settings. The widgets will be removed from the site once the theme is uploaded, and you will have to put them back in, afterwards (this is the perfect opportunity to clean out your widget sections!)
