@@ -1,5 +1,5 @@
 #### Links
-* [Demo](#)
+* [Demo](http://halfapx-frosted-cupcake-demo.blogspot.ch/)
 * [Download](https://github.com/mynimi/Frosted-Cupcake/archive/master.zip)
 
 <br>
